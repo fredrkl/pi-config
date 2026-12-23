@@ -1,0 +1,11 @@
+{
+  "name": "@fredrkl/pi-config",
+  "version": "0.1.0",
+  "description": "Reusable prompt templates for Pi",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "files": ["prompts/*.md"],
+  "pi": {
+    "prompts": ["./prompts/*.md"]
+  }
+}
