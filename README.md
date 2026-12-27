@@ -1,5 +1,9 @@
 # Pi config
 
+To install Pi go to: <https://pi.dev/download>.
+
+## Config
+
 This repo contains my personal configuration for Pi. To install it, run:
 
  ```bash
